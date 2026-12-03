@@ -1,6 +1,21 @@
-# ericzaworski.com
+# Eric Zaworski | Personal website
 
-Source for [Eric Zaworski's personal website](https://ericzaworski.com).
+[ericzaworski.com](https://ericzaworski.com/) is Eric Zaworski's personal website, with his professional background, awards, published writing, and contact information. Eric is a performance marketer who writes about marketing, business, and culture.
+
+This repository contains the website's source code. For Eric's current biography and contact details, visit the [live website](https://ericzaworski.com/).
+
+## Find Eric's work
+
+| Page | What you'll find |
+| --- | --- |
+| [About Eric Zaworski](https://ericzaworski.com/) | Professional background and links to current work |
+| [Awards](https://ericzaworski.com/awards) | Awards and recognition |
+| [Published writing](https://ericzaworski.com/published) | Published work and article links |
+| [Contact Eric](https://ericzaworski.com/contact) | Public contact information |
+
+Profiles linked from the website: [LinkedIn](https://www.linkedin.com/in/eric-zaworski/), [X / Twitter](https://twitter.com/ericzawo), and [Instagram](https://instagram.com/ericzawo).
+
+## How the site is built
 
 A small static site built with HTML, CSS, and vanilla JavaScript. No package installation or build step is required.
 
