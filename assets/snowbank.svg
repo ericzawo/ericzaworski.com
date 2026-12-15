@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="12" viewBox="0 0 720 12">
+  <defs>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="#c0ddfa"/>
+      <stop offset="1" stop-color="#ecf6ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ice)" stroke="#9fc8ef" stroke-width=".9" d="
+    M-2 5 H3 Q11 5 18 4 T35 3.5 Q41 4 46 3.6 T59 4.2
+    C70 6 77 5 85 5 Q94 5 99 4 T111 4.5
+    Q121 5 129 4.5 C144 4 151 2 163 2.5
+    Q173 3 179 2.6 T195 3.5 Q204 5 213 4.5
+    C232 4 239 6 253 5.5 Q262 5 268 5.5 T282 5
+    Q291 4 297 4.7 T314 5 C331 4 335 2.5 347 3.2
+    Q352 3.7 359 3.3 T375 4 Q385 5 391 4.5 T407 5
+    C430 6 437 4 448 4.5 Q457 5 467 3.6 T484 3
+    Q490 3.5 495 3 T505 3 Q516 4 524 3.8 T540 4.6
+    C551 6 560 5 567 5 Q574 5 579 5.5 T595 5
+    Q609 4 618 4.4 T638 3.4 Q647 2 654 2.8 T666 3
+    C681 2 695 5 712 5 H722 V14 H-2 Z"/>
+</svg>
