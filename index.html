@@ -95,6 +95,32 @@
       padding: 80px 20px 80px;
     }
 
+    .snowfall {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: -1;
+      color: #7392ad;
+    }
+    body.dark .snowfall { color: #e1efff; }
+    .snowfall span {
+      position: absolute;
+      top: -5px;
+      width: var(--size);
+      height: var(--size);
+      border-radius: 50%;
+      background: currentColor;
+      animation: snowfall var(--fall) linear var(--delay) infinite,
+                 sway var(--sway) ease-in-out var(--delay) infinite alternate;
+    }
+    @keyframes snowfall {
+      to { transform: translateY(calc(100vh + 5px)); }
+    }
+    @keyframes sway {
+      to { translate: var(--drift) 0; }
+    }
+
     @keyframes fadeIn { to { opacity: 1; } }
 
     ::selection { background: var(--highlight); color: #000; }
@@ -236,6 +262,7 @@
   </style>
   <link rel="stylesheet" href="underdog.css">
   <script src="underdog.js" defer></script>
+  <script src="snowfall.js" defer></script>
 </head>
 <body>
 <!-- Floating Header -->
