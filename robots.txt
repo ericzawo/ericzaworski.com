@@ -1,3 +1,5 @@
+# Public pages and assets are open to search engines and AI crawlers.
 User-agent: *
 Allow: /
-Sitemap: https://www.ericzaworski.com/sitemap.xml
+
+Sitemap: https://ericzaworski.com/sitemap.xml
